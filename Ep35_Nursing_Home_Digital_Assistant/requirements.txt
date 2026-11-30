@@ -18,7 +18,7 @@ requests==2.31.0
 signalwire==2.1.0
 six==1.16.0
 twilio==6.54.0
-urllib3==2.1.0
+urllib3==2.8.0
 Werkzeug==3.0.1
 yarl==1.9.4
 Flask-SocketIO==5.3.6
