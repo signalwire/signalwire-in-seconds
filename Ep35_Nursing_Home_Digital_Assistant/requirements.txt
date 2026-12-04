@@ -14,7 +14,7 @@ MarkupSafe==2.1.3
 multidict==6.0.4
 PyJWT==1.7.1
 pytz==2023.3.post1
-requests==2.31.0
+requests==2.33.0
 signalwire==2.1.0
 six==1.16.0
 twilio==6.54.0
